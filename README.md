@@ -79,23 +79,27 @@ plt.show()
 ## Output
 ## Original Image
 
-<img width="181" height="247" alt="image" src="https://github.com/user-attachments/assets/563b9036-4a27-4b10-b889-8c546b98ce9e" />
+<img width="181" height="247" alt="Screenshot 2026-11-26 140058" src="https://github.com/user-attachments/assets/1701c063-1680-4e3d-aeef-039b8f734623" />
+
 
 
 ## Global Thresholding
+<img width="240" height="296" alt="image" src="https://github.com/user-attachments/assets/6bfebe29-3f08-43bd-93eb-f87327f8c10e" />
 
-<img width="230" height="292" alt="image" src="https://github.com/user-attachments/assets/91ef117a-df4e-4144-8c54-a65cbd70b95e" />
+
 
 
 
 ## Adaptive Thresholding
 
-<img width="252" height="297" alt="image" src="https://github.com/user-attachments/assets/06596fa2-bbb6-4626-a648-f4db7485ec42" />
+<img width="252" height="297" alt="Screenshot 2026-11-26 140138" src="https://github.com/user-attachments/assets/0eebd9ad-7fed-44e2-b045-725c16adce09" />
+
 
 
 ## Otsu's Method
 
-<img width="210" height="296" alt="image" src="https://github.com/user-attachments/assets/5933449e-2787-435e-8fa7-707d3b3e3270" />
+<img width="210" height="296" alt="Screenshot 2026-11-26 140203" src="https://github.com/user-attachments/assets/eaf5f7be-34c6-4a87-b7ab-74ba2ccd452f" />
+
 
 
 
